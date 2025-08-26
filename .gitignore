@@ -1,0 +1,22 @@
+# Gitignore for Django Projects
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+/db.sqlite3-journal
+
+# Static files
+/static/
+
+# Media files
+/media/
+
+# IDE / Editor folders
+.vscode/
+.idea/

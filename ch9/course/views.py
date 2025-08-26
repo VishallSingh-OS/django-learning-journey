@@ -1,0 +1,12 @@
+from django.shortcuts import render
+from django.http import HttpResponse
+# Create your views here.
+
+def learn_sql(request):
+
+    #bussiness logic
+
+    return render(request, 'course/django.html' )
+
+def learn_fastapi(request):
+    return render(request, 'course/fastapi.html')
